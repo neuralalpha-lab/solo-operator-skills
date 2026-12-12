@@ -1,0 +1,5 @@
+今日の報告（架空の例）：ストアのタイトルを替えて3日目。閲覧は伸びている。
+
+PJC_EVENT {"business":"biz_a","kind":"launch","title":"ストアのタイトル変更","date":"2026-01-05","status":"done","note":"戻し方：前のタイトルに戻す"}
+PJC_METRIC {"business":"biz_a","exp":"a-first","metric":"store_views_7d","value":150,"period":"2026-01-06〜01-12","source":"ストアの管理画面"}
+PJC_EXP {"id":"a-first","status":"running","note":"判定日までこのまま続ける"}
