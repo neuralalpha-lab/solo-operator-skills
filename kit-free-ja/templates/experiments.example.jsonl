@@ -1,0 +1,3 @@
+{"id":"a-title-01","business":"biz_a","owner":"事業A","title":"ストアのタイトルを『得られること』が先に来る形に","hypothesis":"タイトルで中身が分かれば、7日閲覧が増える","metric":"store_views_7d","baseline":"7日 120","start":"2026-01-05","judge":"2026-01-19","keep":"7日閲覧が 180 以上","stop":"7日閲覧が 120 以下","level":"L2","origin":"data","status":"running","source":"架空の例"}
+{"id":"b-hook-01","business":"biz_b","owner":"事業B","title":"記事の最初の3行に結論を置く","metric":"article_views_7d","start":"2026-01-05","judge":"2026-01-19","keep":"7日閲覧が前の1.5倍","stop":"前と同じかそれ以下","level":"L2","origin":"coo","status":"running","source":"架空の例"}
+{"id":"a-title-01","status":"kept","note":"7日閲覧 210（目安 180）・架空の例"}
